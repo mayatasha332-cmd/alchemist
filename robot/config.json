@@ -6,7 +6,7 @@
     "GBPUSD",
     "BTCUSD"
   ],
-  "profile": "intra2",
+  "profile": "intra1",
   "riskPercent": 0.5,
   "maxOpen": 2,
   "dailyLossPercent": 2
