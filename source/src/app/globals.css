@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-paper: var(--theme-paper);
+  --color-surface: var(--theme-surface);
+  --color-ink: var(--theme-ink);
+  --color-soft: var(--theme-soft);
+  --color-line: var(--theme-line);
+  --color-pink: #c4175f;
+  --color-blush: var(--theme-blush);
+  --color-buy: var(--theme-buy);
+  --color-sell: var(--theme-sell);
+}
+
+:root {
+  --theme-paper: #f1f4f7;
+  --theme-surface: #ffffff;
+  --theme-ink: #16202b;
+  --theme-soft: #55636f;
+  --theme-line: #d3dae1;
+  --theme-blush: #fbe4ee;
+  --theme-buy: #1d5bd0;
+  --theme-sell: #c43a17;
+}
+
+:root[data-theme="dark"] {
+  --theme-paper: #0c1017;
+  --theme-surface: #131924;
+  --theme-ink: #e6edf3;
+  --theme-soft: #8b98a8;
+  --theme-line: #232d3d;
+  --theme-blush: #351627;
+  --theme-buy: #4c8bf5;
+  --theme-sell: #ef5a3c;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+h1, h2, h3 {
+  font-stretch: 88%;
+  text-wrap: balance;
+}
+p, li {
+  text-wrap: pretty;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+  font-stretch: 92%;
+}
+:focus-visible {
+  outline: 2px solid var(--color-pink);
+  outline-offset: 2px;
+}
+button, select, summary, label {
+  touch-action: manipulation;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(350%);
+  }
+}
+.progress > i {
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: var(--color-pink);
+  animation: slide 1.3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress > i {
+    animation-duration: 4s;
+  }
+}
