@@ -1,0 +1,13 @@
+{
+  "mode": "real",
+  "markets": [
+    "XAUUSD",
+    "EURUSD",
+    "GBPUSD",
+    "BTCUSD"
+  ],
+  "profile": "intra2",
+  "riskPercent": 0.5,
+  "maxOpen": 2,
+  "dailyLossPercent": 2
+}
